@@ -1,0 +1,1 @@
+# EC_IT143_W6.3_Performance_Analysis_em.sql
